@@ -1,0 +1,50 @@
+.tablediv{
+  background-color: antiquewhite;
+  width: 100%;
+  text-align: center;
+  color:blue;
+  margin: auto;
+
+}
+
+.d{
+  width: 100%;
+}
+
+.btndiv{
+  flex:display;
+  gap: 5px;
+  padding: auto;
+  margin: auto;
+  margin-left: 5px;
+  margin-right: 5px;
+  text-align: center; 
+}
+
+.mainbtn{
+  flex: display;
+}
+
+.formdiv{
+
+  border: 1px solid black;
+  text-align:center;
+  margin: auto;
+  width: 30%;
+  color:brown;
+  background-color: rgb(218, 237, 245);
+}
+
+.bt{
+  border: 2px solid brown;
+  background-color: rgb(86, 201, 247);
+  color:black;
+  border-radius: 8px;
+  margin: 15px;
+  padding: 5px;
+  text-align: center;
+}
+
+.heading{
+  text-align: center;
+}

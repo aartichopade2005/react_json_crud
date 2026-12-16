@@ -1,0 +1,52 @@
+{
+  "students": [
+    {
+      "name": "Aarju",
+      "email": "aarju@gmail.com",
+      "age": "15",
+      "contact": "9876545678",
+      "password": "aarju@123",
+      "image": "data:image/jpeg;base64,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",
+      "address": {
+        "pincode": "444701",
+        "area": "Sai Nagar",
+        "city": "Amravati"
+      },
+      "gender": "Female",
+      "course": [
+        "Java",
+        "Python",
+        "SpringBoot"
+      ],
+      "id": "JbyZi-4Mv-U"
+    },
+    {
+      "name": "Anuj",
+      "email": "anuj@gmail.com",
+      "age": "21",
+      "contact": "6789009876",
+      "password": "anuj2123",
+      "gender": "Male",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgl6XLGmKN4GX1drT9TmSldDW2TZCpG2p3tEIiJWY7QQ&s=10",
+      "course": [
+        "SpringBoot",
+        "React"
+      ],
+      "address": {
+        "pincode": "444232",
+        "area": "Chhoti Mjjit",
+        "city": "Pune"
+      },
+      "id": "G507kDc46Oo"
+    }
+  ],
+  "courses": [
+    {
+      "name": "java",
+      "fees": "45344",
+      "duration": "Six Month",
+      "id": "rcw7qNU5bac"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
